@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: dim_airport
+    columns:
+      - name: airport_id
+        tests:
+          - unique
+
+  - name: dim_cancellation
+    columns:
+      - name: cancellation_code
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['A', 'B', 'C', 'D', 'F']

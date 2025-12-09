@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: flight_data
+    database: FLIGHT_DB
+    schema: RAW
+    tables:
+      - name: raw_data
+
+  - name: flight_data_Mart
+    database: FLIGHT_DB
+    schema: Data_Mart
+    tables:
+      - name: dim_airport
+      - name: dim_date
+      - name: dim_time
+      - name: dim_airlines
+      - name: dim_cancellation
+      - name: fact_flight_performance
